@@ -16,8 +16,8 @@ conclusion), `REFLECTION.md`, unit tests (`test_*.py`) and a `results/` folder (
 
 ## Author
 
-- Name: **TODO: write your name here**
-- Student ID: **TODO: write your student ID here**
+- Name: **Howaida Mahmoud al essaway: write your name here**
+- Student ID: **231049: write your student ID here**
 
 ## Run everything
 
