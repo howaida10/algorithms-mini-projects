@@ -1,0 +1,18 @@
+Algorithms are step by step recipes for solving problems. A good algorithm solves the problem
+correctly and uses as little time and memory as it can. The study of algorithms asks how the cost of an
+algorithm grows when the input grows. A heap is a tree stored in an array, and a heap lets us find the
+smallest item quickly. To find the most frequent words in a text we count the words and then keep only
+the best k words in a small heap. The heap never grows larger than k, so the work stays small even when the
+text is large. This is the idea behind many tools that report the top results of a very long list.
+Algorithms are step by step recipes for solving problems. A good algorithm solves the problem
+correctly and uses as little time and memory as it can. The study of algorithms asks how the cost of an
+algorithm grows when the input grows. A heap is a tree stored in an array, and a heap lets us find the
+smallest item quickly. To find the most frequent words in a text we count the words and then keep only
+the best k words in a small heap. The heap never grows larger than k, so the work stays small even when the
+text is large. This is the idea behind many tools that report the top results of a very long list.
+Algorithms are step by step recipes for solving problems. A good algorithm solves the problem
+correctly and uses as little time and memory as it can. The study of algorithms asks how the cost of an
+algorithm grows when the input grows. A heap is a tree stored in an array, and a heap lets us find the
+smallest item quickly. To find the most frequent words in a text we count the words and then keep only
+the best k words in a small heap. The heap never grows larger than k, so the work stays small even when the
+text is large. This is the idea behind many tools that report the top results of a very long list.
